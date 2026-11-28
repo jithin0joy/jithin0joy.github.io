@@ -16,7 +16,42 @@ My long-term goal is to contribute to research and development of trustworthy, e
 
 ## Academic Research & Publications
 
-During my Master of Computer Applications (MCA) at **Amrita Vishwa Vidyapeetham**, I worked on research projects involving graph-based machine learning and wireless communication networks.
+During my Master of Computer Applications (MCA) at **Amrita Vishwa Vidyape
+---
+
+## Independent Research Projects
+
+### Graph Search Algorithms and Multi-Criteria Path Planning
+
+**Ongoing Research | Graph Algorithms | Combinatorial Optimisation**
+
+[View Research Project](Projects/graph-search-algorithms/)
+
+[View Jupyter Notebook](Projects/graph-search-algorithms/Dijkstra_and_Astar_Search.ipynb)
+
+This project explores fundamental graph search
+algorithms, including Dijkstra's algorithm and
+A* search, as a foundation for investigating
+advanced path planning problems.
+
+My research interests include:
+
+- Shortest-path optimisation
+- Bidirectional graph search
+- Heuristic-based search
+- Resource-constrained routing
+- Energy-aware electric vehicle routing
+- Large-scale road network analysis
+
+The long-term objective is to investigate how
+resource constraints affect the computational
+performance of exact routing algorithms.
+
+**Status:** Ongoing independent research and
+experimental learning.
+
+---
+etham**, I worked on research projects involving graph-based machine learning and wireless communication networks.
 
 ### 1. Comprehensive Study on Mobile Ad-hoc Routing Protocols: OLSR, AODV and DSDV
 
@@ -138,6 +173,39 @@ The reconstructed experiments are separate from the original university disserta
 
 ---
 
+## Independent Research Projects
+
+### Graph Search Algorithms and Multi-Criteria Path Planning
+
+**Ongoing Research | Graph Algorithms | Combinatorial Optimisation**
+
+[View Research Project](Projects/graph-search-algorithms/)
+
+[View Jupyter Notebook](Projects/graph-search-algorithms/Dijkstra_and_Astar_Search.ipynb)
+
+This project explores fundamental graph search
+algorithms, including Dijkstra's algorithm and
+A* search, as a foundation for investigating
+advanced path planning problems.
+
+My research interests include:
+
+- Shortest-path optimisation
+- Bidirectional graph search
+- Heuristic-based search
+- Resource-constrained routing
+- Energy-aware electric vehicle routing
+- Large-scale road network analysis
+
+The long-term objective is to investigate how
+resource constraints affect the computational
+performance of exact routing algorithms.
+
+**Status:** Ongoing independent research and
+experimental learning.
+
+---
+
 ## Professional Experience
 
 ### Oracle Health (Formerly Cerner)
@@ -222,19 +290,76 @@ These are my developing research interests and intended future directions, rathe
 
 ---
 
-## Research Journey
 
-My academic and professional experiences have shaped my progression toward AI research:
+## Current Research Interests
 
-**2021–2022:** Studied graph partitioning and GNN architectures during my MCA dissertation.
+My research interests span Artificial Intelligence,
+Graph Algorithms, Combinatorial Optimisation and
+Healthcare Technology.
 
-**2022:** Contributed to an IEEE conference publication comparing MANET routing protocols using NS-3 simulations.
+I am particularly interested in developing efficient,
+reliable and interpretable computational methods
+for solving complex real-world problems.
 
-**2022–Present:** Developed professional experience in healthcare technology, clinical workflows, data validation and automation at Oracle Health.
+### Graph Algorithms and Network Optimisation
 
-**Current Direction:** Building on these foundations to explore explainable, trustworthy and evidence-grounded AI for healthcare.
+- Shortest-path algorithms and heuristic search
+- Bidirectional graph search
+- Multi-criteria path planning
+- Resource-constrained shortest-path problems
+- Energy-aware routing and electric vehicle routing
+- Computational efficiency in large-scale networks
+
+### Graph Machine Learning
+
+- Graph Neural Networks (GNNs)
+- Graph partitioning and spectral methods
+- Graph-based recommendation systems
+- Learning-based heuristics for path planning
+- Knowledge graphs and network representations
+
+### Artificial Intelligence and Machine Learning
+
+- Explainable Artificial Intelligence (XAI)
+- Natural Language Processing (NLP)
+- Large Language Models (LLMs)
+- Retrieval-Augmented Generation (RAG)
+- Trustworthy AI and uncertainty communication
+
+### AI and Healthcare Technology
+
+- Evidence-grounded clinical information retrieval
+- Explainable AI for healthcare decision support
+- Reliable and interpretable healthcare AI systems
+- Healthcare data analysis and clinical information systems
+
+## Current Research Direction
+
+Building upon my academic research in mobile ad-hoc
+routing protocols and graph partitioning, I am currently
+exploring graph search algorithms and constrained
+path planning in large networks.
+
+My current independent research focuses on understanding
+Dijkstra's algorithm and A* search as foundations for
+investigating more advanced routing algorithms.
+
+A proposed research question is:
+
+> How does the available energy budget affect the runtime
+> and search effort of exact bidirectional routing on
+> real road networks?
+
+I am interested in investigating this question through
+algorithm implementation, computational experiments
+and real-world network datasets.
+
+These research interests represent ongoing learning
+and future research directions rather than claims
+of completed experimental research.
 
 ---
+
 
 ## Awards and Recognition
 
