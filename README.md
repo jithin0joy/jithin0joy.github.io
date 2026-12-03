@@ -58,6 +58,4 @@ security and analytical problem-solving.
 
 [View Cybersecurity & CTF Repository](https://github.com/jithin0joy/Cybersecurity-and-CTF)
 
-**Status:** Historical educational learning archive.
-
 Published work, educational reconstructions and proposed research are distinguished. Only authorised public materials and independently developed demonstrations should be shared; proprietary employer code and confidential data must not be published.
