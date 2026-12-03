@@ -30,4 +30,34 @@ Graph algorithms, combinatorial optimisation, multi-criteria path planning, grap
 
 This repository hosts the portfolio website through GitHub Pages. Academic and technical project materials are maintained separately in [Academic Projects](https://github.com/jithin0joy/Academic-Projects) and [Technical Projects](https://github.com/jithin0joy/Technical-Projects).
 
+## Cybersecurity & Technical Foundations
+
+### B10S Cybersecurity Community — 2020
+
+During my college years, I participated in the
+B10S ethical hacking and cybersecurity community,
+where I was introduced to Capture the Flag (CTF)
+challenges and technical problem-solving.
+
+My learning activities included:
+
+- Digital forensics and file analysis
+- Network packet analysis using Wireshark
+- Reverse engineering and assembly fundamentals
+- Web application security concepts
+- Classical cryptography
+- Python and C programming
+
+The repository documents six historical CTF
+challenges, 17 Python exercises and six C
+programming exercises.
+
+These activities contributed to my foundational
+understanding of computer systems, programming,
+security and analytical problem-solving.
+
+[View Cybersecurity & CTF Repository](https://github.com/jithin0joy/Cybersecurity-and-CTF)
+
+**Status:** Historical educational learning archive.
+
 Published work, educational reconstructions and proposed research are distinguished. Only authorised public materials and independently developed demonstrations should be shared; proprietary employer code and confidential data must not be published.
